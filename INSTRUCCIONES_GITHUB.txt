@@ -1,0 +1,15 @@
+INSTRUCCIONES RÁPIDAS
+
+1. Sube a GitHub:
+   - index.html
+   - README.md
+   - .nojekyll
+   - INSTRUCCIONES_GITHUB.txt
+
+2. Activa GitHub Pages:
+   Settings > Pages > main / root.
+
+3. La imagen del QR se carga desde Drive:
+   https://drive.google.com/thumbnail?id=1t3ze3ecmDQhHBPn1gHxyECrk8zD39LKw&sz=w1000
+
+4. Asegúrate de que el archivo de Drive esté abierto para cualquier persona con el enlace.
